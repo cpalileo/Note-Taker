@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skeleton Plate</title>
+    <link rel="stylesheet" href="/assets/css/game.css" />
+  </head>
+  <body>
+    <div class="game-shell">
+      <header class="game-header">
+        <div>
+          <p class="eyebrow">Text Prototype</p>
+          <h1>Skeleton Plate</h1>
+        </div>
+        <button id="new-game-btn" class="btn btn-secondary">New Game</button>
+      </header>
+
+      <main class="game-layout">
+        <section class="panel stats-panel">
+          <h2>Status</h2>
+          <div id="stats-grid" class="stats-grid"></div>
+          <div class="meta">
+            <p><span>Turn</span> <strong id="turn-count">-</strong></p>
+            <p><span>Phase</span> <strong id="phase-label">-</strong></p>
+          </div>
+        </section>
+
+        <section class="panel story-panel">
+          <div id="scene-title" class="scene-title">Loading...</div>
+          <div id="game-log" class="game-log" aria-live="polite"></div>
+          <div id="choices" class="choices"></div>
+          <div id="outcome-banner" class="outcome-banner hidden"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/assets/js/game.js"></script>
+  </body>
+</html>

@@ -14,8 +14,8 @@ app.use(express.static(path.join(__dirname, "public")));
 app.use(express.urlencoded({ extended: true }));
 
 //---Routes---//
-// app.use("/", htmlRoutes);
-// app.use("/api", apiRoutes);
+app.use("/", htmlRoutes);
+app.use("/api", apiRoutes);
 
 //---Server Listener---//
 app.listen(PORT, function () {
